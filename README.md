@@ -1,6 +1,6 @@
 # Meine YouTube-Kanäle – Firefox-Erweiterung
 
-Zeigt dir die **neuesten und noch nicht gesehenen Videos deiner Lieblings-YouTube-Kanäle** – übersichtlich auf einer Seite, mit Videolänge, Wiedergabeliste und Zähler am Symbol. Ohne YouTube-Login, ohne Konto, ohne Werbung, kostenlos.
+Zeigt dir die **neuesten und noch nicht gesehenen Videos deiner Lieblings-YouTube-Kanäle** – übersichtlich auf einer Seite, mit Videolänge, Weiterschauen, Wiedergabeliste und Zähler am Symbol. Ohne YouTube-Login, ohne Konto, ohne Werbung, kostenlos.
 
 Läuft in **Firefox** (Windows, Mac, Linux). Die Erweiterung ist von Mozilla geprüft und signiert.
 
@@ -16,7 +16,7 @@ Läuft in **Firefox** (Windows, Mac, Linux). Die Erweiterung ist von Mozilla gep
 
 Oben rechts erscheint ein rotes Play-Symbol. Falls nicht: auf das Puzzle-Symbol (Erweiterungen) klicken und „Meine YouTube-Kanäle“ anheften.
 
-**Update:** Neue Versionen werden nicht automatisch eingespielt. Einfach die neueste Datei wieder in Firefox ziehen – deine Kanäle bleiben erhalten.
+**Update auf eine neue Version:** Firefox spielt neue Versionen nicht von selbst ein. Lade die neueste Datei einmal neu herunter (Link oben) und ziehe sie wieder ins Firefox-Fenster → „Hinzufügen“. Deine Kanäle, was du schon gesehen hast und deine Wiedergabeliste bleiben erhalten.
 
 ## Kanäle hinzufügen
 
@@ -33,12 +33,14 @@ Alle YouTube-Abos auf einmal: im selben Fenster unter „Alle YouTube-Abos auf e
 
 | Ansicht | Inhalt |
 |---|---|
-| **Ungesehen** | alles, was du noch nicht angeschaut hast |
-| **Neueste** | alle aktuellen Videos |
+| **Neu** | alles, was du noch nicht (zu Ende) geschaut hast |
+| **Gesehen** | was du schon geschaut oder als gesehen markiert hast |
 | **Wiedergabeliste** | Videos mit ＋ einreihen und am Stück schauen |
 
 - **Bild anklicken:** Das Video öffnet sich in einem kleinen YouTube-Fenster. Dort ist alles wie auf YouTube – liken, Untertitel, Qualität. Weitere Klicks benutzen dasselbe Fenster.
 - **Videolänge** steht unten rechts auf jedem Vorschaubild.
+- **Weiterschauen:** Hörst du mittendrin auf, merkt sich die Erweiterung die Stelle – ein roter Balken am Vorschaubild zeigt, wie weit du warst. Beim nächsten Öffnen geht es dort weiter. Als gesehen gilt ein Video, wenn du es fast zu Ende geschaut hast (90 %); dann wandert es nach „Gesehen“. Werbung zählt nie mit.
+- **Suchen oder Kanal wählen:** Steht ein Treffer im anderen Reiter, zeigt ein Knopf unten, wie viele es sind – ein Klick wechselt dorthin.
 - **▶ Abspielen** in der Wiedergabeliste spielt alle Videos nacheinander; fertig geschaute verschwinden aus der Liste.
 - Die **Zahl am roten Symbol** zeigt, wie viele Videos neu sind. Neue Videos werden stündlich geholt; beim ersten Firefox-Start des Tages öffnet sich die Seite von selbst (abschaltbar unter ⚙ Kanäle → Einstellungen).
 
